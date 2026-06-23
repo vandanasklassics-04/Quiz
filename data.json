@@ -1,0 +1,252 @@
+[
+    {
+        "id": "7a309bdb-0c34-4578-9d32-d42f95abb2db",
+        "question": "Let $f$ be a function such that $f(x) + 3f\\left(\\frac{24}{x}\\right) = 4x, x \\neq 0$. Then $f(3) + f(8)$ is equal to",
+        "option_a": "$11$",
+        "option_b": "$10$",
+        "option_c": "$12$",
+        "option_d": "$13$",
+        "correct_option": "C",
+        "suggestion": "Solve the functional equation to find $f(x)$, then substitute $x=3$ and $x=8$."
+    },
+    {
+        "id": "feb54761-2832-4687-a795-d9446a32da55",
+        "question": "If the domain of the function $\\log_5(18x - x^2 - 77)$ is $(\\alpha, \\beta)$ and the domain of the function $\\log(x-1)$ is $(\\gamma, \\delta)$, then $\\alpha^2 + \\beta^2 + \\gamma^2$ is equal to:",
+        "option_a": "$195$",
+        "option_b": "$174$",
+        "option_c": "$186$",
+        "option_d": "$179$",
+        "correct_option": "B",
+        "suggestion": "Determine the intervals for the domains of both logarithmic functions and calculate the required sum of squares."
+    },
+    {
+        "id": "9de23458-01fe-4c1e-be50-286097b7499c",
+        "question": "Let $S = N \\cup \\{0\\}$. Define a relation $R$ from $S$ to $R$ by: $R = \\{(x, y): \\log_e y = x \\log_e\\left(\\frac{2}{5}\\right), x \\in S, y \\in R\\}$. Then, the sum of all the elements in the range of $R$ is equal to:",
+        "option_a": "$\\frac{3}{2}$",
+        "option_b": "$\\frac{5}{3}$",
+        "option_c": "$\\frac{10}{9}$",
+        "option_d": "$\\frac{5}{2}$",
+        "correct_option": "D",
+        "suggestion": "Analyze the relation to find the range and compute the sum of its elements."
+    },
+    {
+        "id": "65130ebb-e6f9-4d43-83f7-2451aba68b0e",
+        "question": "Let $f(x) = \\frac{2x^2 + 16}{2x + 1 + 2x^4 + 32}$. Then the value of $8 \\left( f\\left( \\frac{1}{15} \\right) + f\\left( \\frac{2}{15} \\right) + \\ldots + f\\left( \\frac{59}{15} \\right) \\right)$ is equal to __________.",
+        "option_a": "$118$",
+        "option_b": "$92$",
+        "option_c": "$102$",
+        "option_d": "$108$",
+        "correct_option": "B",
+        "suggestion": "Calculate $f\\left( \\frac{k}{15} \\right)$ for $k = 1, 2, \\ldots, 59$ and sum them up, then multiply by 8."
+    },
+    {
+        "id": "51e69aa7-99e0-4dcc-a185-48781e626c90",
+        "question": "If $S = \\{ a \\in \\mathbb{R} : |2a - 1| = 3[a] + 2\\{a\\} \\}$, where $[t]$ denotes the greatest integer less than or equal to $t$ and $\\{t\\}$ represents the fractional part of $t$, then $72 \\sum_{a \\in S} a$ is equal to __________.",
+        "option_a": "$-6$",
+        "option_b": "$(-\\infty, \\infty)$",
+        "option_c": "$(-6, \\infty)$",
+        "option_d": "$(-\\infty, -3]$",
+        "correct_option": "A",
+        "suggestion": "Solve the equation for $a$ and find the sum of the elements in set $S$."
+    },
+    {
+        "id": "4f74fe16-200f-4559-be4f-cff24f6988a8",
+        "question": "The set of all $a \\in \\mathbb{R}$ for which the equation $x |x - 1| + |x + 2| + a = 0$ has exactly one real root is __________.",
+        "option_a": "$(-\\infty, -3)$",
+        "option_b": "$(-\\infty, 0)$",
+        "option_c": "$(-6, \\infty)$",
+        "option_d": "$(-\\infty, -3]$",
+        "correct_option": "D",
+        "suggestion": "Analyze the behavior of the function to determine the conditions for having exactly one real root."
+    },
+    {
+        "id": "4d653c10-551c-4135-9420-9a5a178b801c",
+        "question": "The domain of the function $f(x) = \\frac{1}{\\sqrt{[x]^2 - 3[x] - 10}}$ is (where $[x]$ denotes the greatest integer less than or equal to $x$) __________.",
+        "option_a": "$(-\\infty, -2) \\cup (5, \\infty)$",
+        "option_b": "$(-\\infty, -3] \\cup [6, \\infty)$",
+        "option_c": "$(-\\infty, -2) \\cup [6, \\infty)$",
+        "option_d": "$(-\\infty, -3] \\cup [5, \\infty)$",
+        "correct_option": "A",
+        "suggestion": "Determine the values of $x$ for which the expression under the square root is positive."
+    },
+    {
+        "id": "676c1c57-d177-4455-b122-810bd01dbb36",
+        "question": "Let $A = \\{1, 2, 3, 4, 5\\}$ and $B = \\{1, 2, 3, 4, 5, 6\\}$. Then the number of functions $f: A \\to B$ satisfying $f(1) + f(2) = f(4) - 1$ is equal to __________.",
+        "option_a": "$2011$",
+        "option_b": "$1010$",
+        "option_c": "$2010$",
+        "option_d": "$1011$",
+        "correct_option": "C",
+        "suggestion": "Set up the equation based on the conditions and count the valid mappings from $A$ to $B$."
+    },
+    {
+        "id": "bf4d0797-cca7-4b85-80a1-8c7f95dc51b8",
+        "question": "Let $f: \\mathbb{R} - \\{0, 1\\} \\to \\mathbb{R}$ be a function such that $f(x) + f\\left( \\frac{1}{1 - x} \\right) = 1 + x$. Then $f(2)$ is equal to __________.",
+        "option_a": "$\\frac{9}{2}$",
+        "option_b": "$\\frac{7}{4}$",
+        "option_c": "$\\frac{9}{4}$",
+        "option_d": "$\\frac{7}{3}$",
+        "correct_option": "C",
+        "suggestion": "Use the functional equation to find $f(2)$ by substituting appropriate values."
+    },
+    {
+        "id": "01086287-b365-48fb-8262-6300b495ffb2",
+        "question": "Let the sets A and B denote the domain and range respectively of the function $f(x) = \\frac{1}{\\sqrt{[x]}} - x$, where $[x]$ denotes the smallest integer greater than or equal to $x$. Then among the statements (S1) : $A \\cap B = (1, \\infty) - \\mathbb{N}$ and (S2) : $A \\cup B = (1, \\infty)$",
+        "option_a": "only (S1) is true",
+        "option_b": "both (S1) and (S2) are true",
+        "option_c": "neither (S1) nor (S2) is true",
+        "option_d": "only (S2) is true",
+        "correct_option": "A",
+        "suggestion": "Analyze the definitions of the sets A and B based on the function's behavior."
+    },
+    {
+        "id": "46b55c74-aaed-47ed-bc7e-4529c5f2dadf",
+        "question": "Consider a function $f : \\mathbb{N} \\to \\mathbb{R}$, satisfying $f(1) + 2f(2) + 3f(3) + \\ldots + xf(x) = x(x + 1)f(x); x \\geq 2$ with $f(1) = 1$. Then $\\frac{1}{f(2022)} + \\frac{1}{f(2028)}$ is equal to",
+        "option_a": "$8200$",
+        "option_b": "$8000$",
+        "option_c": "$8400$",
+        "option_d": "$8100$",
+        "correct_option": "C",
+        "suggestion": "Use the recursive definition of $f(x)$ to find the values of $f(2022)$ and $f(2028)$."
+    },
+    {
+        "id": "85e7ae6c-ba98-4063-856d-17d8064e3f47",
+        "question": "If the domain of the function $f(x) = \\frac{[x]}{1 + x^2}$, where $[x]$ is the greatest integer $\\leq x$, is $[2, 6]$, then its range is",
+        "option_a": "$\\left\\{ \\frac{5}{26}, \\frac{2}{5} \\right\\} - \\left\\{ \\frac{9}{29 \\cdot 109}, \\frac{18}{89 \\cdot 53} \\right\\}$",
+        "option_b": "$\\left\\{ \\frac{5}{26}, \\frac{2}{5} \\right\\} - \\left\\{ \\frac{9}{29 \\cdot 109}, \\frac{18}{89 \\cdot 53} \\right\\}$",
+        "option_c": "$\\left\\{ \\frac{5}{37}, \\frac{2}{5} \\right\\} - \\left\\{ \\frac{9}{29 \\cdot 109}, \\frac{18}{89 \\cdot 53} \\right\\}$",
+        "option_d": "$\\left\\{ \\frac{5}{37}, \\frac{2}{5} \\right\\}$",
+        "correct_option": "B",
+        "suggestion": "Evaluate the function at the endpoints of the domain to determine the range."
+    },
+    {
+        "id": "9449e6a2-2f08-45f8-9e2a-b89a86635140",
+        "question": "The number of functions $f : \\{1, 2, 3, 4\\} \\to \\{a \\in \\mathbb{Z} : |a| \\leq 8\\}$ satisfying $f(n) + \\frac{1}{n}f(n + 1) = 1, \\forall n \\in \\{1, 2, 3\\}$ is",
+        "option_a": "$3$",
+        "option_b": "$4$",
+        "option_c": "$1$",
+        "option_d": "$2$",
+        "correct_option": "B",
+        "suggestion": "Set up the equations based on the given conditions and solve for the number of valid functions."
+    },
+    {
+        "id": "27b6c616-9c79-47a7-9ac2-3ebe7cf4aa17",
+        "question": "Let $[t]$ denote the greatest integer $\\leq t$. Then the equation in $x, [x]^2 + 2[x + 2] - 7 = 0$ has:",
+        "option_a": "exactly two solutions",
+        "option_b": "exactly four integral solutions",
+        "option_c": "no integral solution",
+        "option_d": "infinitely many solutions",
+        "correct_option": "B",
+        "suggestion": "Analyze the quadratic equation and the integer constraints to find the number of solutions."
+    },
+    {
+        "id": "31cff474-f667-48e0-b437-d75c4c25e75d",
+        "question": "Let $f(x)$ be a quadratic polynomial such that $f(-1) + f(2) = 0$. If one of the roots of $f(x) = 0$ is $3$, then its other root lies in:",
+        "option_a": "$(-1, 0)$",
+        "option_b": "$(1, 3)$",
+        "option_c": "$(-3, -1)$",
+        "option_d": "$(0, 1)$",
+        "correct_option": "A",
+        "suggestion": "Use Vieta's formulas to determine the relationship between the roots and the given conditions."
+    },
+    {
+        "id": "48304bfe-3a47-4cb3-b9fb-90c1cd351756",
+        "question": "Let $f(1, 3) \\to \\mathbb{R}$ be a function defined by $f(x) = \\frac{x[x]}{1+x^2}$, where $[x]$ denotes the greatest integer $\\leq x$. Then the range of $f$ is:",
+        "option_a": "$\\left(\\frac{2}{5}, \\frac{3}{5}\\right) \\cup \\left(\\frac{3}{4}, \\frac{4}{5}\\right)$",
+        "option_b": "$\\left(\\frac{2}{5}, \\frac{1}{2}\\right) \\cup \\left(\\frac{3}{4}, \\frac{5}{5}\\right)$",
+        "option_c": "$\\left(\\frac{2}{4}, \\frac{5}{5}\\right)$",
+        "option_d": "$\\left(\\frac{3}{5}, \\frac{5}{5}\\right)$",
+        "correct_option": "A",
+        "suggestion": "Analyze the function's behavior over the specified interval to determine the range."
+    },
+    {
+        "id": "6f697382-6d17-47b9-9092-23ae4f51a11f",
+        "question": "If $f(x) = \\log_e\\left(\\frac{1-x}{1+x}\\right), |x| < 1$, then $f\\left(\\frac{2x}{1+x^2}\\right)$ is equal to:",
+        "option_a": "$2f(x)$",
+        "option_b": "$f(x^2)$",
+        "option_c": "$(f(x))^2$",
+        "option_d": "$-2f(x)$",
+        "correct_option": "A",
+        "suggestion": "Use properties of logarithms to simplify the expression."
+    },
+    {
+        "id": "fb8977e9-7059-4335-a951-db3cd2c41a58",
+        "question": "Let $f(x) = a^x \\ (a > 0)$ be written as $f(x) = f_1(x) + f_2(x)$, where $f_1(x)$ is an even function and $f_2(x)$ is an odd function. Then $f_1(x+y) + f_1(x-y)$ equals:",
+        "option_a": "$2f_1(x)f_1(y)$",
+        "option_b": "$2f_1(x+y)f_1(x-y)$",
+        "option_c": "$2f_1(x)f_2(y)$",
+        "option_d": "$2f_2(x+y)f_2(x-y)$",
+        "correct_option": "A",
+        "suggestion": "Use the properties of even and odd functions to derive the result."
+    },
+    {
+        "id": "9d964ecd-cc08-4c80-8011-c664161a8f82",
+        "question": "If $f(x) + 2f\\left(\\frac{1}{x}\\right) = 3x, x \\neq 0$ and $S = \\{x \\in \\mathbb{R} : f(x) = f(-x)\\};$ then S:",
+        "option_a": "contains exactly two elements.",
+        "option_b": "contains more than two elements.",
+        "option_c": "is an empty set.",
+        "option_d": "contains exactly one element.",
+        "correct_option": "A",
+        "suggestion": "Analyze the functional equation to find the specific values of $x$ that satisfy the condition."
+    },
+    {
+        "id": "13b2b9b8-5a07-433f-8c0c-8d4db488190e",
+        "question": "Let $f(n) = \\left[\\frac{1}{3} + \\frac{3n}{100}\\right] n$, where $[n]$ denotes the greatest integer less than or equal to $n$. Then $\\sum_{n=1}^{56} f(n)$ is equal to:",
+        "option_a": "56",
+        "option_b": "689",
+        "option_c": "1287",
+        "option_d": "1399",
+        "correct_option": "C",
+        "suggestion": "Calculate the sum by evaluating $f(n)$ for each integer from 1 to 56."
+    },
+    {
+        "id": "a1980967-ff49-4a5a-88f8-45b17cd3c090",
+        "question": "The range of the function $f(x) = \\frac{x}{1+|x|}, x \\in \\mathbb{R}$, is",
+        "option_a": "$\\mathbb{R}$",
+        "option_b": "$(-1, 1)$",
+        "option_c": "$\\mathbb{R} - \\{0\\}$",
+        "option_d": "$[-1, 1]$",
+        "correct_option": "B",
+        "suggestion": "Analyze the behavior of the function as $x$ approaches positive and negative infinity to determine the range."
+    },
+    {
+        "id": "167aa58d-6769-45e0-b0af-c36e38a03d96",
+        "question": "The domain of the function $f(x) = \\frac{1}{\\sqrt{|x| - x}}$ is",
+        "option_a": "$(0, \\infty)$",
+        "option_b": "$(-\\infty, 0)$",
+        "option_c": "$(-\\infty, \\infty) - \\{0\\}$",
+        "option_d": "$(-\\infty, \\infty)$",
+        "correct_option": "A",
+        "suggestion": "Ensure the expression under the square root is non-negative to find the valid domain."
+    },
+    {
+        "id": "d4cd49a1-1935-4603-8f7c-c7ac003e50a5",
+        "question": "A real valued function $f(x)$ satisfies the functional equation $f(x-y) = f(x)f(y) - f(a-x)f(a+y)$ where $a$ is a given constant and $f(0) = 1$, $f(2a - x)$ is equal to",
+        "option_a": "$-f(x)$",
+        "option_b": "$f(x)$",
+        "option_c": "$f(a) + f(a - x)$",
+        "option_d": "$f(-x)$",
+        "correct_option": "B",
+        "suggestion": "Substitute $x$ and $y$ appropriately to simplify the functional equation."
+    },
+    {
+        "id": "e782fbd0-4057-4427-91b9-6995d338b7b6",
+        "question": "The graph of the function $y = f(x)$ is symmetrical about the line $x = 2$, then",
+        "option_a": "$f(x) = -f(-x)$",
+        "option_b": "$f(2 + x) = f(2 - x)$",
+        "option_c": "$f(x) = f(-x)$",
+        "option_d": "$f(x + 2) = f(x - 2)$",
+        "correct_option": "B",
+        "suggestion": "Use the property of symmetry to derive the relationship between $f(2+x)$ and $f(2-x)$."
+    },
+    {
+        "id": "9ff599fb-76e0-421d-837a-4c876b71df0d",
+        "question": "If $f: \\mathbb{R} \\to \\mathbb{R}$ satisfies $f(x+y) = f(x) + f(y)$, for all $x, y \\in \\mathbb{R}$, and $f(1) = 7$, then $\\sum_{r=1}^{n} f(r)$ is",
+        "option_a": "$\\frac{7n(n+1)}{2}$",
+        "option_b": "$\\frac{7n}{2}$",
+        "option_c": "$\\frac{7(n+1)}{2}$",
+        "option_d": "$7n + (n+1)$",
+        "correct_option": "A",
+        "suggestion": "Use the property of linearity of $f$ to express the sum in terms of $f(1)$."
+    }
+]

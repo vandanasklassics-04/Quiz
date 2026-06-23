@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Questions</title>
+
+    <!-- MathJax config for dollar symbol LaTeX -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [
+                    ['$', '$']
+                ],
+                displayMath: [
+                    ['$$', '$$']
+                ],
+                processEscapes: true,
+                processEnvironments: true
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+
+    <script
+        id="MathJax-script"
+        async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            padding: 30px;
+            background: #f8fafc;
+            color: #111827;
+        }
+
+        h1 {
+            font-family: Arial, sans-serif;
+            margin-bottom: 20px;
+        }
+
+        .top-actions {
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .preview-box {
+            font-size: 22px;
+            line-height: 1.8;
+        }
+
+        .question-title {
+            font-weight: bold;
+            margin-bottom: 12px;
+            font-size: 18px;
+            font-family: Arial, sans-serif;
+        }
+
+        .question-text {
+            margin-bottom: 20px;
+        }
+
+        .options {
+            margin-top: 15px;
+            margin-left: 25px;
+        }
+
+        .option {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 21px;
+            align-items: flex-start;
+        }
+
+        .option-label {
+            min-width: 35px;
+            font-family: Arial, sans-serif;
+        }
+
+        .option-text {
+            flex: 1;
+        }
+
+        .correct-answer {
+            margin-top: 15px;
+            font-size: 17px;
+            color: #15803d;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        .suggestion-box {
+            margin-top: 16px;
+            padding: 14px 16px;
+            background: #f0fdf4;
+            border-left: 4px solid #16a34a;
+            border-radius: 8px;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .suggestion-title {
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            color: #15803d;
+            margin-bottom: 6px;
+            font-size: 16px;
+        }
+
+        .edit-form {
+            display: none;
+            margin-top: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        label {
+            display: block;
+            margin-top: 14px;
+            font-weight: bold;
+            color: #374151;
+        }
+
+        textarea {
+            width: 100%;
+            height: 120px;
+            padding: 12px;
+            margin-top: 8px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            box-sizing: border-box;
+            font-family: Consolas, monospace;
+        }
+
+        .suggestion-textarea {
+            height: 100px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            box-sizing: border-box;
+            font-family: Consolas, monospace;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 12px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            background: #2563eb;
+            color: white;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .delete-btn {
+            background: #dc2626;
+        }
+
+        .delete-btn:hover {
+            background: #b91c1c;
+        }
+
+        .cancel-btn {
+            background: #6b7280;
+        }
+
+        .cancel-btn:hover {
+            background: #4b5563;
+        }
+
+        .actions {
+            margin-top: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .help-text {
+            font-size: 14px;
+            color: #6b7280;
+            margin-top: 6px;
+            margin-bottom: 12px;
+        }
+
+        .empty-state {
+            background: #ffffff;
+            border: 1px dashed #cbd5e1;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            color: #6b7280;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Edit Questions</h1>
+
+<div class="top-actions">
+    <a href="/download">
+        <button type="button">Download Excel</button>
+    </a>
+
+    <a href="/clear">
+        <button type="button" class="delete-btn">Delete All & Upload New</button>
+    </a>
+</div>
+
+<hr>
+
+{% if questions|length == 0 %}
+
+<div class="empty-state">
+    No questions found. Please upload a new image.
+</div>
+
+{% endif %}
+
+{% for q in questions %}
+
+<div class="card">
+
+    <!-- LATEX TEXTBOOK PREVIEW -->
+    <div id="preview-{{ q.id }}" class="preview-box">
+
+        <div class="question-title">
+            Question {{ loop.index }}
+        </div>
+
+        <div class="question-text">
+            {{ q.question|default('', true)|safe }}
+        </div>
+
+        <div class="options">
+            <div class="option">
+                <span class="option-label">A.</span>
+                <span class="option-text">{{ q.option_a|default('', true)|safe }}</span>
+            </div>
+
+            <div class="option">
+                <span class="option-label">B.</span>
+                <span class="option-text">{{ q.option_b|default('', true)|safe }}</span>
+            </div>
+
+            <div class="option">
+                <span class="option-label">C.</span>
+                <span class="option-text">{{ q.option_c|default('', true)|safe }}</span>
+            </div>
+
+            <div class="option">
+                <span class="option-label">D.</span>
+                <span class="option-text">{{ q.option_d|default('', true)|safe }}</span>
+            </div>
+        </div>
+
+        <div class="correct-answer">
+            Correct Option: {{ q.correct_option|default('', true) }}
+        </div>
+
+        {% if q.suggestion %}
+        <div class="suggestion-box">
+            <div class="suggestion-title">
+                Suggestion
+            </div>
+            <div>
+                {{ q.suggestion|safe }}
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="actions">
+            <button type="button" onclick="showEdit('{{ q.id }}')">
+                Edit
+            </button>
+
+            <a href="/delete/{{ q.id }}">
+                <button type="button" class="delete-btn">
+                    Delete
+                </button>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- EDIT FORM -->
+    <div id="edit-{{ q.id }}" class="edit-form">
+
+        <form method="POST" action="/update/{{ q.id }}">
+
+            <h3>Edit Question</h3>
+
+            <div class="help-text">
+                Use dollar symbols for math. Example:
+                The value of $x^2 + 2x + 1$ is
+            </div>
+
+            <label>Question</label>
+            <textarea name="question">{{ q.question|default('', true) }}</textarea>
+
+            <label>Option A</label>
+            <input
+                type="text"
+                name="option_a"
+                value="{{ q.option_a|default('', true) }}"
+                placeholder="Option A example: $[-1,1]$"
+            >
+
+            <label>Option B</label>
+            <input
+                type="text"
+                name="option_b"
+                value="{{ q.option_b|default('', true) }}"
+                placeholder="Option B example: $[1,4]$"
+            >
+
+            <label>Option C</label>
+            <input
+                type="text"
+                name="option_c"
+                value="{{ q.option_c|default('', true) }}"
+                placeholder="Option C example: $[0,16]$"
+            >
+
+            <label>Option D</label>
+            <input
+                type="text"
+                name="option_d"
+                value="{{ q.option_d|default('', true) }}"
+                placeholder="Option D example: $[1,16]$"
+            >
+
+            <label>Correct Option</label>
+            <input
+                type="text"
+                name="correct_option"
+                value="{{ q.correct_option|default('', true) }}"
+                placeholder="Correct Option"
+            >
+
+            <label>Suggestion</label>
+            <textarea
+                name="suggestion"
+                class="suggestion-textarea"
+                placeholder="Suggestion or explanation"
+            >{{ q.suggestion|default('', true) }}</textarea>
+
+            <button type="submit">
+                Update
+            </button>
+
+            <button type="button" class="cancel-btn" onclick="cancelEdit('{{ q.id }}')">
+                Cancel
+            </button>
+
+            <a href="/delete/{{ q.id }}">
+                <button type="button" class="delete-btn">
+                    Delete
+                </button>
+            </a>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+<script>
+    function renderMath() {
+        if (window.MathJax && MathJax.typesetPromise) {
+            MathJax.typesetPromise();
+        }
+    }
+
+    function showEdit(id) {
+        const preview = document.getElementById("preview-" + id);
+        const edit = document.getElementById("edit-" + id);
+
+        if (preview && edit) {
+            preview.style.display = "none";
+            edit.style.display = "block";
+        }
+    }
+
+    function cancelEdit(id) {
+        const preview = document.getElementById("preview-" + id);
+        const edit = document.getElementById("edit-" + id);
+
+        if (preview && edit) {
+            edit.style.display = "none";
+            preview.style.display = "block";
+            renderMath();
+        }
+    }
+
+    window.addEventListener("load", function () {
+        renderMath();
+    });
+</script>
+
+</body>
+</html>

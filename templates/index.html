@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Questions</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background: #f8fafc;
+            color: #111827;
+        }
+
+        .upload-card {
+            max-width: 650px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 14px;
+            border: 1px solid #d1d5db;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #6b7280;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        input[type="file"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            box-sizing: border-box;
+            background: #ffffff;
+        }
+
+        button {
+            padding: 12px 24px;
+            margin-top: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            background: #2563eb;
+            color: white;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .note {
+            margin-top: 12px;
+            color: #6b7280;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .result {
+            margin-top: 25px;
+            padding: 15px;
+            background: #fff7ed;
+            border-left: 4px solid #f97316;
+            border-radius: 8px;
+            white-space: pre-wrap;
+            font-family: Consolas, monospace;
+            font-size: 14px;
+            max-height: 350px;
+            overflow-y: auto;
+        }
+
+        .actions {
+            margin-top: 25px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .secondary-btn {
+            background: #16a34a;
+        }
+
+        .secondary-btn:hover {
+            background: #15803d;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="upload-card">
+
+    <h1>Upload Questions</h1>
+
+    <div class="subtitle">
+        Upload a single image or a multi-page PDF. The app will extract MCQ questions,
+        options, correct option, and suggestion.
+    </div>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <label>
+            Upload Image or PDF
+        </label>
+
+        <input
+            type="file"
+            name="file"
+            accept=".pdf,.jpg,.jpeg,.png,.webp"
+            required
+        >
+
+        <div class="note">
+            Supported formats: PDF, JPG, JPEG, PNG, WEBP.
+            <br>
+            PDF files can contain multiple pages.
+        </div>
+
+        <button type="submit">
+            Extract Questions
+        </button>
+
+    </form>
+
+    <div class="actions">
+        <a href="/edit">
+            <button type="button" class="secondary-btn">
+                View / Edit Questions
+            </button>
+        </a>
+    </div>
+
+    {% if extracted_text %}
+    <div class="result">
+        {{ extracted_text }}
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
